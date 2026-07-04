@@ -95,7 +95,7 @@
       "changelog": "v1.0.1: Fixed a silent bug where restoring a backup kept your current characters and household money instead of rolling them back - your Parafolk names, ages, and family finances are now correctly restored. Backups are also much smaller (around 50MB instead of 400MB+) because large auto-generated files are skipped and refilled automatically on restore. Compatible with the Paralives July 2026 update. v1.0.0: Initial release.",
       "version": "1.0.1",
       "download": "https://github.com/6xvl/paralives-plugins-index/raw/main/plugins/fixes/safer-saves/SaferSaves.dll",
-      "sha256": "e4dde754ecff05f0a93a9f1198084d2e7751f7d87f4f5a63ad5308f5a5a8fe95",
+      "sha256": "6d52cb98442471aa01d9ceae33f98a1202486c21ddc23eeadb2f4e8df9598b80",
       "size_bytes": 29696,
       "homepage": "https://github.com/6xvl/paralives-plugins-index/tree/main/plugins/fixes/safer-saves",
       "category": "fixes"
