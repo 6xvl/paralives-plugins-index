@@ -92,15 +92,14 @@
       "name": "Safer Saves",
       "author": "6ix",
       "description": "Protects your saved games from being lost or corrupted. Every save is written safely off to the side and only swapped in once it's fully on disk, so a crash or power loss mid-save never leaves you with a broken file. It also quietly keeps your last 5 saves as backups, checks each save before loading, and - if one ever looks damaged - offers to restore the most recent good backup (keeping your damaged files in a '.corrupt' folder just in case). Press F8 any time for an instant manual backup. Works on its own in the background; safe to add or remove at any time.",
-      "changelog": "v1.0.1: Fixed a silent bug where restoring a backup kept your current characters and household money instead of rolling them back - your Parafolk names, ages, and family finances are now correctly restored. Backups are also much smaller (around 50MB instead of 400MB+) because large auto-generated files are skipped and refilled automatically on restore. Compatible with the Paralives July 2026 update. v1.0.0: Initial release.",
-      "version": "1.0.1",
+      "changelog": "v1.0.2: Save integrity checks now also cover character and household data files, so damage to a sim or to household money/family data is detected before loading instead of slipping through. v1.0.1: Fixed a silent bug where restoring a backup kept your current characters and household money instead of rolling them back - your Parafolk names, ages, and family finances are now correctly restored. Backups are also much smaller (around 50MB instead of 400MB+) because large auto-generated files are skipped and refilled automatically on restore. Compatible with the Paralives July 2026 update. v1.0.0: Initial release.",
+      "version": "1.0.2",
       "download": "https://github.com/6xvl/paralives-plugins-index/raw/main/plugins/fixes/safer-saves/SaferSaves.dll",
-      "sha256": "6d52cb98442471aa01d9ceae33f98a1202486c21ddc23eeadb2f4e8df9598b80",
+      "sha256": "d1dab4972f30c75875776266f6461479c91796246b1d831f63dd713524cc3664",
       "size_bytes": 29696,
       "homepage": "https://github.com/6xvl/paralives-plugins-index/tree/main/plugins/fixes/safer-saves",
       "category": "fixes"
     },
-
     {
       "id": "6ix.StatsOverlay",
       "name": "Stats Overlay",
