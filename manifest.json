@@ -83,7 +83,7 @@
       "version": "2.2.1",
       "download": "https://github.com/6xvl/paralives-plugins-index/raw/main/plugins/fixes/stop-reimporting/StopReimporting.dll",
       "sha256": "850fbc29b88963fef7d41a09d311f6e4e5c1e630aa8fc1f09087929a98ff20f9",
-      "size_bytes": 82944,
+      "size_bytes": 83456,
       "homepage": "https://github.com/6xvl/paralives-plugins-index/tree/main/plugins/fixes/stop-reimporting",
       "category": "fixes"
     },
