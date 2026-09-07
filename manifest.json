@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-07-28T10:41:15Z",
+  "updated": "2026-09-07T14:09:10Z",
   "thumbnail_base": "https://github.com/6xvl/paralives-plugins-index/raw/main/assets/thumbnails",
   "categories": [
     {
@@ -142,10 +142,10 @@
       "name": "Traits",
       "author": "xSauroXplayer",
       "description": "Adds a traits panel to character creation so you can give your Parafolk personality traits, and they save with your game. The whole mod is a single file with all 521 icons built in, and it creates an editable Resources folder on first launch so you can add, remove, or re-skin traits yourself. It keeps its trait data in its own file, so it never touches your game saves. Authored and maintained by xSauroXplayer.",
-      "version": "1.2.5",
-      "download": "https://github.com/XSauroxPlayer/ParalivesTraitsProject/releases/download/V1.2.5/ParalivesTraitsProject.dll",
-      "sha256": "bc87858667bd36ee6f6dc3ec3c814e76bd39bb0fb50c571228bce81dea571324",
-      "size_bytes": 8968704,
+      "version": "1.2.6",
+      "download": "https://github.com/XSauroxPlayer/ParalivesTraitsProject/releases/download/V1.2.6/ParalivesTraitsProject.dll",
+      "sha256": "b66ac9ce511cf55baedac94e26945bfbcd6a9547f85626528a4a14a4a76ad1c7",
+      "size_bytes": 9025024,
       "homepage": "https://github.com/XSauroxPlayer/ParalivesTraitsProject",
       "category": "gameplay",
       "thumbnail": "https://github.com/XSauroxPlayer/ParalivesTraitsProject/raw/main/thumbnail.png"
